@@ -1,6 +1,8 @@
 <div align="center">
 
 # 🏥 OpenMRS IT Risk Assessment — AlfredMerie Hospital
+<img width="1200" height="300" alt="image" src="https://github.com/user-attachments/assets/1571c3aa-0bdd-4b06-8471-c9cf1f361f0b" />
+
 
 **A structured cybersecurity & compliance risk assessment of a cloud-hosted OpenMRS EMR environment (AWS EC2 + RDS)**
 
