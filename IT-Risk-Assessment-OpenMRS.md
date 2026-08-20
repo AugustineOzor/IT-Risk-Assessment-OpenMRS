@@ -196,6 +196,8 @@ Below is a high-level description of the hospital's EMR architecture:
 4. **Security Layers:** Security Groups, IAM policies, encryption (TLS).
 5. **Monitoring:** Logs and metrics captured in CloudWatch and CloudTrail.
 
+<img width="2400" height="1560" alt="image" src="https://github.com/user-attachments/assets/0ed81522-a5ed-4476-9aac-c2330358fcc2" />
+
 ### 2.5 Risk Context
 
 Healthcare systems are increasingly targeted by cybercriminals due to the high value of PHI. On the black market, medical records fetch 10–20 times more than credit card data. For AlfredMerie, this means:
@@ -615,6 +617,8 @@ The assessment of AlfredMerie Hospital's OpenMRS EC2 Application Server and AWS 
 - **Business Sensitivity:** Because these systems underpin core clinical operations, downtime or breach leads directly to patient safety concerns.
 
 ### 7.2 Integrated Risk Heat Map
+<img width="2300" height="1520" alt="image" src="https://github.com/user-attachments/assets/0b3d86e4-9b20-4ed4-b187-f9e223a9a95d" />
+
 
 When combining EC2 and RDS risks, the heat map visualization ([Appendix B](#appendix-b-risk-matrices-and-heat-maps)) shows:
 
@@ -641,6 +645,7 @@ Because of the tight coupling between EC2 and RDS, risks often compound rather t
    - **Result:** Application unresponsive at the busiest time, affecting hundreds of patients simultaneously.
 
 ### 7.4 Top 10 Enterprise-Level Risks
+<img width="2200" height="1400" alt="image" src="https://github.com/user-attachments/assets/0ea0e009-c785-45de-a436-b60931824656" />
 
 1. Unauthorized Access to EC2 (OEC201)
 2. SQL Injection Attacks on RDS (RDS301)
@@ -670,6 +675,7 @@ The evaluation underscores the need for coordinated mitigation: securing both EC
 ---
 
 ## 8. Recommendations
+<img width="2400" height="960" alt="image" src="https://github.com/user-attachments/assets/595a2d07-bb8d-4588-8cd6-249b34d4a050" />
 
 The risk assessment highlights that AlfredMerie Hospital's OpenMRS EMR environment carries High residual risk across both the EC2 application and RDS database. To mitigate these risks effectively, recommendations are grouped into Immediate, Short-Term, and Ongoing Measures, mapped to regulatory and industry frameworks.
 
