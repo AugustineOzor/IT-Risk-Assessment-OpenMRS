@@ -1,87 +1,8 @@
 <div align="center">
 
 # 🏥 IT Risk Assessment of OpenMRS for AlfredMerie Hospital
-<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1f3a"/>
-      <stop offset="55%" stop-color="#122c52"/>
-      <stop offset="100%" stop-color="#0b1f3a"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e3008c"/>
-      <stop offset="100%" stop-color="#ff6a3d"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="85%" cy="30%" r="65%">
-      <stop offset="0%" stop-color="#1e4f8f" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#1e4f8f" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
-    </pattern>
-  </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
-  <rect width="1200" height="300" fill="url(#glow)"/>
-
-  <!-- Top accent bar -->
-  <rect x="0" y="0" width="1200" height="6" fill="url(#accent)"/>
-
-  <!-- Decorative circuit-style lines suggesting cloud infrastructure -->
-  <g stroke="#3a6ea5" stroke-width="1.5" fill="none" opacity="0.45">
-    <path d="M 830 260 L 830 210 L 900 210 L 900 160"/>
-    <path d="M 960 260 L 960 190 L 1020 190 L 1020 120"/>
-    <path d="M 1080 260 L 1080 150 L 1140 150 L 1140 90"/>
-    <circle cx="900" cy="160" r="4" fill="#66b3ff"/>
-    <circle cx="1020" cy="120" r="4" fill="#66b3ff"/>
-    <circle cx="1140" cy="90" r="4" fill="#66b3ff"/>
-    <circle cx="830" cy="210" r="4" fill="#66b3ff"/>
-    <circle cx="960" cy="190" r="4" fill="#66b3ff"/>
-    <circle cx="1080" cy="150" r="4" fill="#66b3ff"/>
-  </g>
-
-  <!-- Shield + cross emblem -->
-  <g transform="translate(78,95)">
-    <path d="M55 0 L108 20 V64 C108 100 84 122 55 132 C26 122 2 100 2 64 V20 Z"
-          fill="#132c52" stroke="url(#accent)" stroke-width="3"/>
-    <rect x="42" y="34" width="26" height="66" rx="6" fill="#ffffff"/>
-    <rect x="22" y="54" width="66" height="26" rx="6" fill="#ffffff"/>
-  </g>
-
-  <!-- Title block -->
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="230" y="118" font-size="46" font-weight="700" fill="#ffffff">IT Risk Assessment</text>
-    <text x="230" y="158" font-size="26" font-weight="600" fill="#8fd0ff">OpenMRS Electronic Medical Records &#183; AWS EC2 &amp; RDS</text>
-
-    <!-- divider -->
-    <rect x="232" y="178" width="560" height="3" fill="url(#accent)" rx="1.5"/>
-
-    <text x="230" y="212" font-size="20" fill="#c7d6ea">AlfredMerie Hospital &#183; Security, Availability &amp; HIPAA Compliance</text>
-
-    <!-- Badge row -->
-    <g font-size="15" font-weight="600">
-      <rect x="230" y="232" width="112" height="30" rx="15" fill="#3a0a24" stroke="#e3008c" stroke-width="1"/>
-      <text x="286" y="252" fill="#ff9ecf" text-anchor="middle">HIGH RISK</text>
-
-      <rect x="352" y="232" width="90" height="30" rx="15" fill="#0d2a44" stroke="#2b6cb0" stroke-width="1"/>
-      <text x="397" y="252" fill="#8fd0ff" text-anchor="middle">HIPAA</text>
-
-      <rect x="452" y="232" width="98" height="30" rx="15" fill="#0d2a44" stroke="#2b6cb0" stroke-width="1"/>
-      <text x="501" y="252" fill="#8fd0ff" text-anchor="middle">NIST CSF</text>
-
-      <rect x="560" y="232" width="118" height="30" rx="15" fill="#0d2a44" stroke="#2b6cb0" stroke-width="1"/>
-      <text x="619" y="252" fill="#8fd0ff" text-anchor="middle">ISO/IEC 27001</text>
-
-      <rect x="688" y="232" width="80" height="30" rx="15" fill="#1a1a1a" stroke="#ff9900" stroke-width="1"/>
-      <text x="728" y="252" fill="#ffb84d" text-anchor="middle">AWS</text>
-    </g>
-  </g>
-
-  <!-- Bottom accent bar -->
-  <rect x="0" y="294" width="1200" height="6" fill="url(#accent)"/>
-</svg>
+<img width="2400" height="600" alt="image" src="https://github.com/user-attachments/assets/56d550a3-22ad-4898-b03c-8f187009830d" />
+ 
 
 **Confidential – For Internal Use Only**
 <img width="300" height="75" alt="banner (1)" src="https://github.com/user-attachments/assets/9e8813b7-5e86-4c2a-860b-8f0c3353486f" />
