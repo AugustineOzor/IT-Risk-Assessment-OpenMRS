@@ -5,7 +5,6 @@
  
 
 **Confidential – For Internal Use Only**
-<img width="300" height="75" alt="banner (1)" src="https://github.com/user-attachments/assets/9e8813b7-5e86-4c2a-860b-8f0c3353486f" />
 
 ![Status](https://img.shields.io/badge/Status-Confidential-red)
 ![Risk Level](https://img.shields.io/badge/Overall%20Risk-High-orange)
